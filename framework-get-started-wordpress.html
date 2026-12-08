@@ -120,6 +120,12 @@
       .fw-gs .fw-hero br{
       display:none !important;
     }  
+    @media (max-width:767px){
+  body:has(.fw-sticky.is-visible) .to-top{
+    bottom:92px !important;
+    transition:bottom .25s ease;
+  }
+}
   </style>
   <section class="fw-hero" style="background: #E9F1F2; color: #3E3531; display: flex; flex-direction: column; justify-content: center">
     <div class="fw-hero-inner" style="width: 100%">
